@@ -1,0 +1,13 @@
+{
+  "name": "Tab Exporter",
+  "description": "Export Tabs to blob",
+  "version": "0.1",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }, 
+  "permissions" : [
+      "tabs", "tabGroups"
+  ]
+}
